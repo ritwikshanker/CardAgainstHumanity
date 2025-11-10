@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Black Card -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M30,25 L70,25 L70,75 L30,75 Z" />
+
+    <!-- White Card -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M38,33 L78,33 L78,83 L38,83 Z" />
+</vector>
